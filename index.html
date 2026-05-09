@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FIFA World Cup Tournament Manager</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div>
+      <section id="countdown" style="padding: 40px">
+        <div class="hero-left">
+          <div class="logo">
+            <img src="./images/FIFA.png" alt="" width="150PX" />
+          </div>
+          <div class="title">
+            <h3>FIFA World Cup 2026™</h3>
+            <h4>11 June - 19 July</h4>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="timeremaining">
+            <div class="days">
+              <div class="number"><h3 id="days"></h3></div>
+              <div class="label">days</div>
+            </div>
+            <div class="hours">
+              <div class="number"><h3 id="hours"></h3></div>
+              <div class="label">hours</div>
+            </div>
+            <div class="min">
+              <div class="number"><h3 id="minutes"></h3></div>
+              <div class="label">mins</div>
+            </div>
+            <div class="secs">
+              <div class="number"><h3 id="seconds"></h3></div>
+              <div class="label">secs</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="header-hero">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1>World Cup <span>2026</span></h1>
+          <p>USA · Canada · Mexico</p>
+        </div>
+      </div>
+    </div>
+
+    <main>
+      <!-- Group Stage -->
+      <div class="section-title">Group Stage</div>
+      <div class="groups-grid" id="groups-container"></div>
+      <button class="btn-primary" id="finish-group-btn">
+        Finish Group Stage⚽
+      </button>
+
+      <!-- Knockout Stage -->
+      <div class="section-title" id="knockout-title" style="display: none">
+        Knockout Stage
+      </div>
+      <div id="knockout-container"></div>
+
+      <!-- Champion -->
+      <section id="champion-section">
+        <audio id="celebration-audio">
+          <source src="./assets/Waka.mp3" type="audio/mpeg"/>
+        </audio>
+        <div class="confetti">🎉</div>
+        <div class="confetti">🏆</div>
+        <div class="confetti">🎊</div>
+        <div class="confetti">🌟</div>
+        <div class="confetti">✨</div>
+
+        <h1>CHAMPION</h1>
+        <div class="champion-content">
+          <div id="champion-flag"></div>
+          <div class="champion-info">
+            <h2 id="champion-name"></h2>
+            <img
+              src="./images/worldCup.png"
+              alt="World Cup Trophy"
+              height="400px"
+            />
+          </div>
+        </div>
+        <button class="btn-reset" id="reset-btn">↺ Reset Tournament</button>
+      </section>
+    </main>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
